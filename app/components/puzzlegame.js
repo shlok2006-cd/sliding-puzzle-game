@@ -35,9 +35,9 @@ export default function PuzzleGame({ selectedImage, onBackToSelection }) {
   return (
     <div className="min-h-screen flex items-center justify-center bg-gray-100">
       <div className="text-center">
-        <h1 className="text-3xl font-bold mb-4">Sliding Puzzle Game</h1>
+        <h1 className="text-black text-3xl font-bold mb-4">Sliding Puzzle Game</h1>
         
-        <div className="mb-4 text-xl font-semibold">
+        <div className="text-black mb-4 text-xl font-semibold">
           Moves: <span className="text-blue-600">{moves}</span>
         </div>
 
